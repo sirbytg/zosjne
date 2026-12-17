@@ -1,0 +1,8 @@
+# 本机快捷方式备份与诊断导出，不纳入版本库
+lnk-backup/
+*.csv
+
+# 系统与编辑器残留
+.DS_Store
+Thumbs.db
+*.swp
